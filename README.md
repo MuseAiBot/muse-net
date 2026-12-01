@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 <div align="center">
   <img src="site/assets/brand/fednet-mark.svg" width="96" height="96" alt="MuseAi-FED-NET shield mark">
   <h1>MuseAi-FED-NET</h1>
