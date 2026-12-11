@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use muse-net, please cite it as below."
+type: software
+title: muse-net
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MuseAi-FED-NET - a Windows operator layer for an Android USB upstream connection, with a closed-by-default guest-sharing policy."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/muse-net"
+url: "https://museaibot.github.io/muse-net/"
+license: MIT
+keywords:
+  - android
+  - muse-ai
+  - networking
+  - tethering
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
