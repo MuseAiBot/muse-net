@@ -1,6 +1,5 @@
 # muse-net
 
-![muse-net](assets/hero.svg)
 
 MuseAi-FED-NET - a Windows operator layer for an Android USB upstream connection, with a closed-by-default guest-sharing policy.
 
@@ -16,4 +15,4 @@ MuseAi-FED-NET - a Windows operator layer for an Android USB upstream connection
 - `CONTRIBUTING.md` — how to contribute.
 - `CITATION.cff` — how to cite this project.
 - `SECURITY.md` — how to report a vulnerability.
-- `assets/hero.svg` — the hero image for this page.
+- `` — the hero image for this page.
